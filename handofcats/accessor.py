@@ -86,7 +86,8 @@ class Resolver:
         return d
 
     @reify
-    def _kwonlydefaults(self) -> t.Dict[str, t.Any]:
+    def _kwonlydefaults(self) ->t.Dict[str, t.Any]:
+        """TODO: Implement this function"""
         return self.argspec.kwonlydefaults or {}
 
     def has_default(self, name: str) -> bool:
